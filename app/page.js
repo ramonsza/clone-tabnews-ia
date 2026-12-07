@@ -48,7 +48,7 @@ export default function Home() {
       }}
     >
       <Confetti />
-      <h1>🚧 Página quebrada de propósito 🚧</h1>
+      <h1>🚧 Em construção 🚧</h1>
       <p style={{ maxWidth: "40rem", fontSize: "1.25rem" }}>
         Estamos neste momento reconstruindo o TabNews, um lugar para quem
         trabalha com tech consumir e compartilhar conteúdos
