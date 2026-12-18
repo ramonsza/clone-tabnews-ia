@@ -35,6 +35,10 @@ function stopServer(server) {
 }
 
 export default async function setup({ provide }) {
+  // `next start` roda com NODE_ENV=production e não carrega o
+  // .env.development; carrega aqui para o servidor herdar as credenciais.
+  process.loadEnvFile(".env.development");
+
   const server = spawn("npx", ["next", "start", "--port", String(PORT)], {
     stdio: ["ignore", "ignore", "inherit"],
     detached: true,
